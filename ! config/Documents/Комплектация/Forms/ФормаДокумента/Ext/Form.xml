@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<Button name="ОткрытьРегистр" id="66">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ОткрытьРегистр</CommandName>
+			<ExtendedTooltip name="ОткрытьРегистрРасширеннаяПодсказка" id="67"/>
+		</Button>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Склад" id="7">
+			<DataPath>Объект.Склад</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СкладКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<Pages name="Страницы" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="11"/>
+			<ChildItems>
+				<Page name="ГруппаПродукты" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Продукты</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаПродуктыРасширеннаяПодсказка" id="13"/>
+					<ChildItems>
+						<Table name="Продукты" id="14">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.Продукты</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПродуктыКонтекстноеМеню" id="15"/>
+							<AutoCommandBar name="ПродуктыКоманднаяПанель" id="16"/>
+							<ExtendedTooltip name="ПродуктыРасширеннаяПодсказка" id="17"/>
+							<SearchStringAddition name="ПродуктыСтрокаПоиска" id="18">
+								<AdditionSource>
+									<Item>Продукты</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПродуктыСтрокаПоискаКонтекстноеМеню" id="19"/>
+								<ExtendedTooltip name="ПродуктыСтрокаПоискаРасширеннаяПодсказка" id="20"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПродуктыСостояниеПросмотра" id="21">
+								<AdditionSource>
+									<Item>Продукты</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПродуктыСостояниеПросмотраКонтекстноеМеню" id="22"/>
+								<ExtendedTooltip name="ПродуктыСостояниеПросмотраРасширеннаяПодсказка" id="23"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПродуктыУправлениеПоиском" id="24">
+								<AdditionSource>
+									<Item>Продукты</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПродуктыУправлениеПоискомКонтекстноеМеню" id="25"/>
+								<ExtendedTooltip name="ПродуктыУправлениеПоискомРасширеннаяПодсказка" id="26"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ПродуктыНомерСтроки" id="27">
+									<DataPath>Объект.Продукты.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПродуктыНомерСтрокиКонтекстноеМеню" id="28"/>
+									<ExtendedTooltip name="ПродуктыНомерСтрокиРасширеннаяПодсказка" id="29"/>
+								</LabelField>
+								<InputField name="ПродуктыНоменклатура" id="30">
+									<DataPath>Объект.Продукты.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПродуктыНоменклатураКонтекстноеМеню" id="31"/>
+									<ExtendedTooltip name="ПродуктыНоменклатураРасширеннаяПодсказка" id="32"/>
+								</InputField>
+								<InputField name="ПродуктыСвойство" id="33">
+									<DataPath>Объект.Продукты.Свойство</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПродуктыСвойствоКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="ПродуктыСвойствоРасширеннаяПодсказка" id="35"/>
+								</InputField>
+								<InputField name="ПродуктыКоличество" id="36">
+									<DataPath>Объект.Продукты.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ПродуктыКоличествоКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="ПродуктыКоличествоРасширеннаяПодсказка" id="38"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаБлюда" id="39">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Блюда</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаБлюдаРасширеннаяПодсказка" id="40"/>
+					<ChildItems>
+						<Table name="Блюда" id="41">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.Блюда</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="БлюдаКонтекстноеМеню" id="42"/>
+							<AutoCommandBar name="БлюдаКоманднаяПанель" id="43"/>
+							<ExtendedTooltip name="БлюдаРасширеннаяПодсказка" id="44"/>
+							<SearchStringAddition name="БлюдаСтрокаПоиска" id="45">
+								<AdditionSource>
+									<Item>Блюда</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="БлюдаСтрокаПоискаКонтекстноеМеню" id="46"/>
+								<ExtendedTooltip name="БлюдаСтрокаПоискаРасширеннаяПодсказка" id="47"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="БлюдаСостояниеПросмотра" id="48">
+								<AdditionSource>
+									<Item>Блюда</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="БлюдаСостояниеПросмотраКонтекстноеМеню" id="49"/>
+								<ExtendedTooltip name="БлюдаСостояниеПросмотраРасширеннаяПодсказка" id="50"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="БлюдаУправлениеПоиском" id="51">
+								<AdditionSource>
+									<Item>Блюда</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="БлюдаУправлениеПоискомКонтекстноеМеню" id="52"/>
+								<ExtendedTooltip name="БлюдаУправлениеПоискомРасширеннаяПодсказка" id="53"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="БлюдаНомерСтроки" id="54">
+									<DataPath>Объект.Блюда.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БлюдаНомерСтрокиКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="БлюдаНомерСтрокиРасширеннаяПодсказка" id="56"/>
+								</LabelField>
+								<InputField name="БлюдаНоменклатура" id="57">
+									<DataPath>Объект.Блюда.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БлюдаНоменклатураКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="БлюдаНоменклатураРасширеннаяПодсказка" id="59"/>
+								</InputField>
+								<InputField name="БлюдаСвойство" id="60">
+									<DataPath>Объект.Блюда.Свойство</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БлюдаСвойствоКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="БлюдаСвойствоРасширеннаяПодсказка" id="62"/>
+								</InputField>
+								<InputField name="БлюдаКоличество" id="63">
+									<DataPath>Объект.Блюда.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="БлюдаКоличествоКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="БлюдаКоличествоРасширеннаяПодсказка" id="65"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.Комплектация</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОткрытьРегистр" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть регистр</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть регистр</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьРегистр</Action>
+		</Command>
+	</Commands>
+</Form>

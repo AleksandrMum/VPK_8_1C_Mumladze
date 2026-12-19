@@ -250,9 +250,12 @@
 			<Subsystem>Зарплаты</Subsystem>
 			<Subsystem>ОперУчет</Subsystem>
 			<Subsystem>БизнесПроцессы</Subsystem>
+			<Subsystem>Номенклатура</Subsystem>
+			<Subsystem>Персонал</Subsystem>
 			<CommonModule>РасчетЗарплаты</CommonModule>
 			<Catalog>Номенклатура</Catalog>
 			<Catalog>ЗначенияСвойствНоменклатуры</Catalog>
+			<Catalog>НаборыСвойств</Catalog>
 			<Catalog>Склады</Catalog>
 			<Catalog>Организации</Catalog>
 			<Catalog>ФизическиеЛица</Catalog>
@@ -262,13 +265,20 @@
 			<Document>Операция</Document>
 			<Document>НачислениеЗарплаты</Document>
 			<Document>НевыходыСотрудников</Document>
+			<Document>ПриходнаяНакладная</Document>
+			<Document>РасходнаяНакладная</Document>
+			<Document>Комплектация</Document>
 			<Enum>ВидыНоменклатуры</Enum>
 			<Enum>СтатусыЗаявкиНаАванс</Enum>
 			<DataProcessor>ЗаполнениеКалендаряГрафиков</DataProcessor>
+			<DataProcessor>ВводСоставаНабора</DataProcessor>
 			<InformationRegister>КалендарьГрафиков</InformationRegister>
 			<InformationRegister>СотрудникиПодразделения</InformationRegister>
 			<InformationRegister>ТарифныеСтавки</InformationRegister>
 			<InformationRegister>Невыходы</InformationRegister>
+			<InformationRegister>НаборыСвойствНоменклатуры</InformationRegister>
+			<InformationRegister>СоставНаборов</InformationRegister>
+			<AccumulationRegister>ОстаткиНоменклатуры</AccumulationRegister>
 			<ChartOfCharacteristicTypes>СвойстваНоменклатуры</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ВидыСубконто</ChartOfCharacteristicTypes>
 			<ChartOfAccounts>Основной</ChartOfAccounts>

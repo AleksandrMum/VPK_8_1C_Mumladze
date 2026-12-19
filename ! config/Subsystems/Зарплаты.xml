@@ -24,6 +24,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.НевыходыСотрудников</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.НачислениеЗарплаты</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ЗаполнениеКалендаряГрафиков</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">ChartOfCalculationTypes.Начисления</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
