@@ -245,6 +245,12 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>НСИ</Subsystem>
+			<Subsystem>БухУчет</Subsystem>
+			<Subsystem>Зарплаты</Subsystem>
+			<Subsystem>ОперУчет</Subsystem>
+			<Subsystem>БизнесПроцессы</Subsystem>
+			<CommonModule>РасчетЗарплаты</CommonModule>
 			<Catalog>Номенклатура</Catalog>
 			<Catalog>ЗначенияСвойствНоменклатуры</Catalog>
 			<Catalog>Склады</Catalog>
@@ -253,11 +259,22 @@
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Должности</Catalog>
 			<Catalog>ГрафикиРаботы</Catalog>
+			<Document>Операция</Document>
+			<Document>НачислениеЗарплаты</Document>
+			<Document>НевыходыСотрудников</Document>
 			<Enum>ВидыНоменклатуры</Enum>
 			<Enum>СтатусыЗаявкиНаАванс</Enum>
+			<DataProcessor>ЗаполнениеКалендаряГрафиков</DataProcessor>
+			<InformationRegister>КалендарьГрафиков</InformationRegister>
+			<InformationRegister>СотрудникиПодразделения</InformationRegister>
+			<InformationRegister>ТарифныеСтавки</InformationRegister>
+			<InformationRegister>Невыходы</InformationRegister>
 			<ChartOfCharacteristicTypes>СвойстваНоменклатуры</ChartOfCharacteristicTypes>
 			<ChartOfCharacteristicTypes>ВидыСубконто</ChartOfCharacteristicTypes>
 			<ChartOfAccounts>Основной</ChartOfAccounts>
+			<AccountingRegister>Хозрасчетный</AccountingRegister>
+			<ChartOfCalculationTypes>Начисления</ChartOfCalculationTypes>
+			<CalculationRegister>Начисления</CalculationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
