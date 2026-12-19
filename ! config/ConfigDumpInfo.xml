@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.ГрафикиРаботы" id="275c471c-a027-4914-8b33-f870eaba462b" configVersion="87a0fc909aa9e14f8d152440288b903000000000"/>
+		<Metadata name="Catalog.Должности" id="f9d5e8f2-ecac-47ce-8ee5-f84fd01ec793" configVersion="96f6dda806c0e041aacad257af7fa66100000000"/>
+		<Metadata name="Catalog.Должности.Predefined" id="f9d5e8f2-ecac-47ce-8ee5-f84fd01ec793.1c" configVersion="978f536556140243971d11c5243315b500000000"/>
+		<Metadata name="Catalog.ЗначенияСвойствНоменклатуры" id="5ecc7dd7-357e-4356-a52a-c6d9adab51df" configVersion="ce09a54bfc857242882f11f4bcee458a00000000"/>
+		<Metadata name="Catalog.Номенклатура" id="86d8f928-21ab-42f5-825f-2625141bd3c4" configVersion="b5e2aa0bf04a96428a45450c773c5b3000000000">
+			<Metadata name="Catalog.Номенклатура.Attribute.ВидНоменклатуры" id="ff9582c3-bce0-492d-b5f1-2f39ab0c5b65"/>
+		</Metadata>
+		<Metadata name="Catalog.Организации" id="58793a51-6506-4ff2-8415-601f1944613b" configVersion="7c01c65ce930314aaf3db4dd591a1d7600000000"/>
+		<Metadata name="Catalog.Подразделения" id="2d991ec7-fd5a-4db0-b164-63ddc0ccce6c" configVersion="3b541c80df328846beaec302adba187000000000"/>
+		<Metadata name="Catalog.Подразделения.Predefined" id="2d991ec7-fd5a-4db0-b164-63ddc0ccce6c.1c" configVersion="a1a3a2636a478d45bcb71f1e8530d83800000000"/>
+		<Metadata name="Catalog.Склады" id="bc8fb9ee-7dcd-4baf-9eda-152ae81bdfc6" configVersion="091d19ec70271b4aa24adb9cd19ef48b00000000"/>
+		<Metadata name="Catalog.ФизическиеЛица" id="019d9ff4-c53a-48f2-8b6f-50d124253bfa" configVersion="301cba6fa9efe847a10071c9b8cca9bc00000000"/>
+		<Metadata name="ChartOfAccounts.Основной" id="8ae6d555-0098-46d5-b941-fd23e34b3286" configVersion="b201df1d3b28904db06593fad286cbc300000000">
+			<Metadata name="ChartOfAccounts.Основной.AccountingFlag.Количественный" id="655597fa-cf9a-4e20-bd97-4e594403cb63"/>
+			<Metadata name="ChartOfAccounts.Основной.AccountingFlag.Суммовой" id="d7a23e49-46c9-453f-9029-24e5d0ab8c7d"/>
+		</Metadata>
+		<Metadata name="ChartOfAccounts.Основной.Predefined" id="8ae6d555-0098-46d5-b941-fd23e34b3286.9" configVersion="59e8e634224aef44a02eb8f51af540ee00000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ВидыСубконто" id="123002dc-555d-4891-ae9b-ee1747c6b7b3" configVersion="1b130614e7043844812822a60e2ebfe400000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.ВидыСубконто.Predefined" id="123002dc-555d-4891-ae9b-ee1747c6b7b3.7" configVersion="3e9f9e65ce5f8b48aefe16cdae1ee96600000000"/>
+		<Metadata name="ChartOfCharacteristicTypes.СвойстваНоменклатуры" id="9993cece-7cbd-4f93-a6ac-da2d9273a42e" configVersion="304ab287d68bd8449d44374216ad85f100000000"/>
+		<Metadata name="Configuration.Конфигурация" id="5131c376-ac55-42e7-b2ea-f87201c3fe16" configVersion="80a51b3def4dbb43b44f0b95ae0253d900000000"/>
+		<Metadata name="Enum.ВидыНоменклатуры" id="491cac41-b939-4716-bda7-5b0bbb754a9e" configVersion="0575971fdebe5f49b9b3fb1db9ca755f00000000">
+			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Продукт" id="41038836-4c11-4c59-a73a-8375582d03c0"/>
+			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Набор" id="515b5806-9745-4666-bae1-85d7093022ad"/>
+			<Metadata name="Enum.ВидыНоменклатуры.EnumValue.Блюдо" id="885dc780-e725-492f-bc1c-4d079a468644"/>
+		</Metadata>
+		<Metadata name="Enum.СтатусыЗаявкиНаАванс" id="66a5d419-c23a-46ec-9a29-07d281933da3" configVersion="4bc396c9ba91ca43be11b6bd04a39d5f00000000">
+			<Metadata name="Enum.СтатусыЗаявкиНаАванс.EnumValue.Создана" id="2c464861-291d-4918-81ae-eea1f5f45dad"/>
+			<Metadata name="Enum.СтатусыЗаявкиНаАванс.EnumValue.Выдана" id="8d9cb64a-7123-4bac-b5e2-4127a3317db5"/>
+			<Metadata name="Enum.СтатусыЗаявкиНаАванс.EnumValue.Завершена" id="c07d97ef-5ca7-464f-9225-d5a90a30db67"/>
+			<Metadata name="Enum.СтатусыЗаявкиНаАванс.EnumValue.Утверждена" id="f7c43a13-034b-41e7-a92b-a88404f69ac1"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="45ce3c80-9b0b-42a5-ae7c-72d22d3dc36d" configVersion="628ebd4d4473454680367e5e3b3c80fe00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
