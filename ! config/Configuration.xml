@@ -270,6 +270,7 @@
 			<Document>Комплектация</Document>
 			<Enum>ВидыНоменклатуры</Enum>
 			<Enum>СтатусыЗаявкиНаАванс</Enum>
+			<Report>ВедомостьПродуктовИБлюд</Report>
 			<DataProcessor>ЗаполнениеКалендаряГрафиков</DataProcessor>
 			<DataProcessor>ВводСоставаНабора</DataProcessor>
 			<InformationRegister>КалендарьГрафиков</InformationRegister>

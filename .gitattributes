@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bsl text eol=lf
+*.xml text eol=lf
+*.mdo text eol=lf
+*.dcs text eol=lf
+*.dcss text eol=lf
