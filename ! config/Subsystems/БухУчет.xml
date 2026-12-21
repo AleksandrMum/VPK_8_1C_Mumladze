@@ -22,6 +22,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">ChartOfCharacteristicTypes.ВидыСубконто</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.Отправление</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.Прибытие</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ПотериПоТоварам</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

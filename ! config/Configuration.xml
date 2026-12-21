@@ -273,6 +273,7 @@
 			<Enum>ВидыНоменклатуры</Enum>
 			<Enum>СтатусыЗаявкиНаАванс</Enum>
 			<Report>ВедомостьПродуктовИБлюд</Report>
+			<Report>ПотериПоТоварам</Report>
 			<DataProcessor>ЗаполнениеКалендаряГрафиков</DataProcessor>
 			<DataProcessor>ВводСоставаНабора</DataProcessor>
 			<InformationRegister>КалендарьГрафиков</InformationRegister>
