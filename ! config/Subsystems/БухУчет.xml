@@ -20,6 +20,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.Операция</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">ChartOfAccounts.Основной</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">ChartOfCharacteristicTypes.ВидыСубконто</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Отправление</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Прибытие</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

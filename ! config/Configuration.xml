@@ -262,12 +262,14 @@
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Должности</Catalog>
 			<Catalog>ГрафикиРаботы</Catalog>
-			<Document>Операция</Document>
-			<Document>НачислениеЗарплаты</Document>
 			<Document>НевыходыСотрудников</Document>
+			<Document>НачислениеЗарплаты</Document>
 			<Document>ПриходнаяНакладная</Document>
-			<Document>РасходнаяНакладная</Document>
 			<Document>Комплектация</Document>
+			<Document>РасходнаяНакладная</Document>
+			<Document>Операция</Document>
+			<Document>Отправление</Document>
+			<Document>Прибытие</Document>
 			<Enum>ВидыНоменклатуры</Enum>
 			<Enum>СтатусыЗаявкиНаАванс</Enum>
 			<Report>ВедомостьПродуктовИБлюд</Report>

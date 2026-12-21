@@ -44,7 +44,7 @@
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<BasedOn/>
 			<ExtDimensionTypes>ChartOfCharacteristicTypes.ВидыСубконто</ExtDimensionTypes>
-			<MaxExtDimensionCount>3</MaxExtDimensionCount>
+			<MaxExtDimensionCount>2</MaxExtDimensionCount>
 			<CodeMask/>
 			<CodeLength>9</CodeLength>
 			<DescriptionLength>25</DescriptionLength>

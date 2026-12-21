@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ChartOfAccountsPredefinedItems" version="2.20">
-	<Item id="dfffc35c-0628-4943-9093-d2a886bb30b1">
+	<Item id="94f90f79-c78e-4c25-8b91-766124ecd61b">
 		<Name>Товары</Name>
 		<Code>41</Code>
 		<Description>Товары</Description>
@@ -20,10 +20,6 @@
 				<Turnover>false</Turnover>
 				<AccountingFlags/>
 			</ExtDimensionType>
-			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Свойство">
-				<Turnover>false</Turnover>
-				<AccountingFlags/>
-			</ExtDimensionType>
 		</ExtDimensionTypes>
 	</Item>
 	<Item id="7d7a0f0e-7451-4ae4-a69a-890bd970bc01">
@@ -38,6 +34,10 @@
 			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
 		</AccountingFlags>
 		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Склад">
+				<Turnover>false</Turnover>
+				<AccountingFlags/>
+			</ExtDimensionType>
 			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Номенклатура">
 				<Turnover>false</Turnover>
 				<AccountingFlags/>
@@ -56,6 +56,10 @@
 			<Flag ref="ChartOfAccounts.Основной.AccountingFlag.Суммовой">true</Flag>
 		</AccountingFlags>
 		<ExtDimensionTypes>
+			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Склад">
+				<Turnover>false</Turnover>
+				<AccountingFlags/>
+			</ExtDimensionType>
 			<ExtDimensionType name="ChartOfCharacteristicTypes.ВидыСубконто.Номенклатура">
 				<Turnover>false</Turnover>
 				<AccountingFlags/>
