@@ -252,6 +252,8 @@
 			<Subsystem>БизнесПроцессы</Subsystem>
 			<Subsystem>Номенклатура</Subsystem>
 			<Subsystem>Персонал</Subsystem>
+			<SessionParameter>ТекущийПользователь</SessionParameter>
+			<Role>Полные</Role>
 			<CommonModule>РасчетЗарплаты</CommonModule>
 			<Catalog>Номенклатура</Catalog>
 			<Catalog>ЗначенияСвойствНоменклатуры</Catalog>
@@ -279,6 +281,7 @@
 			<InformationRegister>КалендарьГрафиков</InformationRegister>
 			<InformationRegister>СотрудникиПодразделения</InformationRegister>
 			<InformationRegister>ТарифныеСтавки</InformationRegister>
+			<InformationRegister>Адресация</InformationRegister>
 			<InformationRegister>Невыходы</InformationRegister>
 			<InformationRegister>НаборыСвойствНоменклатуры</InformationRegister>
 			<InformationRegister>СоставНаборов</InformationRegister>
@@ -289,6 +292,8 @@
 			<AccountingRegister>Хозрасчетный</AccountingRegister>
 			<ChartOfCalculationTypes>Начисления</ChartOfCalculationTypes>
 			<CalculationRegister>Начисления</CalculationRegister>
+			<BusinessProcess>ЗаявкаНаАванс</BusinessProcess>
+			<Task>ЗадачиИсполнителей</Task>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

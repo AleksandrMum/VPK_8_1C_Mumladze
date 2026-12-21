@@ -15,7 +15,11 @@
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
 			<Picture/>
-			<Content/>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.ЗаявкаНаАванс</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Task.ЗадачиИсполнителей</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.Адресация</xr:Item>
+			</Content>
 		</Properties>
 		<ChildObjects/>
 	</Subsystem>
