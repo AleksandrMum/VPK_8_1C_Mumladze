@@ -276,6 +276,7 @@
 			<Enum>СтатусыЗаявкиНаАванс</Enum>
 			<Report>ВедомостьПродуктовИБлюд</Report>
 			<Report>ПотериПоТоварам</Report>
+			<Report>ВыплатыСотрудникам</Report>
 			<DataProcessor>ЗаполнениеКалендаряГрафиков</DataProcessor>
 			<DataProcessor>ВводСоставаНабора</DataProcessor>
 			<InformationRegister>КалендарьГрафиков</InformationRegister>
